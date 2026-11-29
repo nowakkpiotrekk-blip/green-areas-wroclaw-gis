@@ -114,7 +114,7 @@ Porównałem 4 ogólnodostępne bazy pod kątem szczegółowości, dokładności
 
 | Baza | Wniosek |
 |---|---|
-| **BDOT10k** | ✅ najwięcej obiektów, jednolita klasyfikacja, dokładność 1:10 000. Wybrana do analizy |
+| **BDOT10k** | najwięcej obiektów, jednolita klasyfikacja, dokładność 1:10 000. Wybrana do analizy |
 | OpenStreetMap | dane niejednorodne, najmniej obiektów zieleni dla Wrocławia |
 | Urban Atlas | minimalna jednostka kartowania 0,25 ha pomija drobną zieleń, aktualizacja co 6 lat |
 | GUS BDL | tylko dane tabelaryczne w granicach administracyjnych, bez geometrii |

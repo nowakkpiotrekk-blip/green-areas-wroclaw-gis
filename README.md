@@ -1,7 +1,7 @@
 #  Analiza przestrzenna terenów zieleni we Wrocławiu
 
 **Gdzie we Wrocławiu brakuje zieleni i czy jej rozmieszczenie jest losowe?**
-Projekt z pracy inżynierskiej: analiza rozkładu i struktury zieleni miejskiej w 48 osiedlach Wrocławia z wykorzystaniem statystyki przestrzennej, metryk krajobrazowych i kartografii tematycznej.
+Projekt: analiza rozkładu i struktury zieleni miejskiej w 48 osiedlach Wrocławia z wykorzystaniem statystyki przestrzennej, metryk krajobrazowych i kartografii tematycznej.
 
 ![Hot-spoty zieleni we Wrocławiu (Getis-Ord Gi*)](images/06_hotspot_getis_ord.jpg)
 

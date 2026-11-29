@@ -1,4 +1,4 @@
-# 🌳 Analiza przestrzenna terenów zieleni we Wrocławiu
+#  Analiza przestrzenna terenów zieleni we Wrocławiu
 
 **Gdzie we Wrocławiu brakuje zieleni i czy jej rozmieszczenie jest losowe?**
 Projekt z pracy inżynierskiej: analiza rozkładu i struktury zieleni miejskiej w 48 osiedlach Wrocławia z wykorzystaniem statystyki przestrzennej, metryk krajobrazowych i kartografii tematycznej.
@@ -7,7 +7,7 @@ Projekt z pracy inżynierskiej: analiza rozkładu i struktury zieleni miejskiej 
 
 ---
 
-## 📌 Najważniejsze wyniki
+##  Najważniejsze wyniki
 
 | | |
 |---|---|
@@ -31,7 +31,7 @@ Najlepiej zazielenione są osiedla na obrzeżach miasta: Grabiszyn-Grabiszynek (
 
 ---
 
-## 🗺️ Mapy
+##  Mapy
 
 ### Udział zieleni w siatce 200 × 200 m
 Współczynnik pokrycia zielenią (GCR) dla każdego pola siatki. Kartogram dazymetryczny, klasy wyznaczone metodą Natural Breaks (Jenks), dobraną do silnie skośnego rozkładu.
@@ -75,7 +75,7 @@ Macierz korelacji Pearsona wykonana w Pythonie (seaborn). Posłużyła do wychwy
 
 ---
 
-## 🔄 Przebieg analizy
+##  Przebieg analizy
 
 ![Schemat metodyki](images/00_schemat_metodyki.jpg)
 
@@ -87,7 +87,7 @@ Macierz korelacji Pearsona wykonana w Pythonie (seaborn). Posłużyła do wychwy
 
 ---
 
-## 🧩 Rozwiązane problemy
+##  Rozwiązane problemy
 
 **1. Nakładające się warstwy BDOT10k zawyżały powierzchnię zieleni**
 Warstwy BDOT10k są tworzone niezależnie, więc ten sam teren bywa np. jednocześnie parkiem i lasem. W efekcie narzędzia takie jak Tabulate Intersection liczyłyby go kilka razy.
@@ -121,7 +121,7 @@ Porównałem 4 ogólnodostępne bazy pod kątem szczegółowości, dokładności
 
 ---
 
-## 🛠️ Narzędzia
+##  Narzędzia
 
 | Narzędzie | Zastosowanie |
 |---|---|
@@ -134,7 +134,7 @@ Porównałem 4 ogólnodostępne bazy pod kątem szczegółowości, dokładności
 
 ---
 
-## 💻 Przykład kodu: metryki krajobrazowe dla osiedli (R)
+##  Przykład kodu: metryki krajobrazowe dla osiedli (R)
 
 ```r
 library(sf); library(terra); library(dplyr); library(landscapemetrics)
@@ -168,7 +168,7 @@ write.csv(wyniki, "metryki_osiedla.csv", row.names = FALSE)
 
 ---
 
-## 📂 Dane źródłowe
+##  Dane źródłowe
 
 - **BDOT10k**: Baza Danych Obiektów Topograficznych, [Geoportal](https://mapy.geoportal.gov.pl/), pobrano 13.09.2025
 - **PRG**: Państwowy Rejestr Granic, [Geoportal](https://www.geoportal.gov.pl/pl/dane/panstwowy-rejestr-granic-prg/), 2024
@@ -177,10 +177,8 @@ write.csv(wyniki, "metryki_osiedla.csv", row.names = FALSE)
 
 ---
 
-## 👤 Autor
-
+##  Autor
 **Piotr Nowak**
-Praca inżynierska *„Analiza terenów zieleni we Wrocławiu z wykorzystaniem technik geoprzestrzennych”*
-Wydział Geoinżynierii, Górnictwa i Geologii · promotor: dr inż. Barbara Wiatkowska
 
-📧 [twój e-mail] · 💼 [LinkedIn]
+
+MAIL: nowakkpiotrekk@gmail.com  LINKEDIN: https://www.linkedin.com/in/piotr-nowak-04027a368 
